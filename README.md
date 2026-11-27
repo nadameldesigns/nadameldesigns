@@ -5,5 +5,5 @@
 <p align="left">
   One of us designs. The other has commit access.
   <br>
-  <i>First rule of Fight Club.</i>
+  <sub><i>First rule of Fight Club.</i></sub>
 </p>
