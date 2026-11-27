@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./design%20x%20build.jpg" alt="Design × Build" width="100%" />
+  <img src="./fight-club.jpg" alt="Design × Build" width="100%" />
 </p>
 
 <p align="left">
