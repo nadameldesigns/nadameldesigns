@@ -3,7 +3,7 @@
 </p>
 
 <p align="left">
-  One of us designs. The other has commit access.
+  One of us designs. The other has commit access!
   <br>
   <sub>First rule of Fight Club.</sub>
 </p>
